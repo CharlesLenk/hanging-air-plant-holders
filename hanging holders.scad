@@ -1,11 +1,12 @@
 include <openscad-utilities/common.scad>
 
+default_size = 80;
 edge_d = 3.5;
 
-cube_holder(100);
-translate([0, 100]) cube_holder(100, double_cube = true);
-translate([0, 200]) diamond_holder(100);
-translate([0, 300]) teardrop_holder(100);
+cube_holder(default_size);
+translate([0, default_size]) cube_holder(default_size, double_cube = true);
+translate([0, 2 * default_size]) diamond_holder(default_size);
+translate([0, 3 * default_size]) teardrop_holder(default_size);
 
 module cube_holder(height, double_cube = false) {
 	eyelets(height, 30);
