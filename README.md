@@ -1,24 +1,17 @@
 # Hanging Air Plant Holders
 
-Project description
+These chainable, geometric holders let you hang air plants in a window or anywhere else you'd like some green. Each holder is available in three sizes by default, but the model is parametric and open source so you can customize it to any size you need. 
 
-Printed images
-
-![](images/models.png)
-
+![](images/chained.webp)
 |||
 |-|-|
-|![](images/image.jpg)|![](images/image.jpg)|
+|![](images/pyramid-thumb.webp)|![](images/diamond-thumb.webp)|
 
 ## Printing
 
-The holders must be printed with supports. Any material can be used to print the holders, thought a material like PLA that's easier to separate from supports is recommended.
-
 PETG or similar filament is required for printing the hooks. PLA is not recommended because it is brittle and loosens more over time when under tension, making it likely to fail.
 
-Snug supports or tree supports, limited to just the bottom wires of the print will produce the best results. Whether the top wires need support will depend on the material you're using, and your printer's calibration.
-
-The below is an image of the cube holder using PrusaSlicer's paint-on support option with snug supports. The supports are configured using the "For support enforcers only" option. The bottom wires and the sides of the bottom eyelet need support.
+PLA works well for the holders. Supports are needed because the model will not self-support during printing. Snug supports or tree supports, limited to just the bottom wires of the print, will produce the best results. The below is an image of the cube holder using paint-on snug supports.
 
 ![](images/supports.png)
 
@@ -32,7 +25,10 @@ With the default settings, each holder is 80mm (about 3-1/8") tall, not includin
 
 |Image|Name|File|Description|
 |-|-|-|-|
-|![](images/image.jpg)|`example_model`|`example.scad`|An example for this table.|
+|![](images/cube_model-thumb.webp)|`cube_holder`|`hanging holders.scad`|A holder in the shape of a cube.|
+|![](images/double_cube_model-thumb.webp)|`cube_holder`|`hanging holders.scad`|A holder in the shape of a cube, superimposed with another cube rotated at 120 degrees. Has an open side so plants can be inserted.|
+|![](images/pyramid_model-thumb.webp)|`pyramid_holder`|`hanging holders.scad`|A holder with an extended pyramid shape on top.|
+|![](images/diamond_model-thumb.webp)|`diamond_holder`|`hanging holders.scad`|A holder with multiple facets.|
 
 # Project Setup for Local Editing
 
