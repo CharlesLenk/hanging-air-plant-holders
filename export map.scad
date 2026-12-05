@@ -1,5 +1,5 @@
 include <openscad-utilities/common.scad>
-use <hanging holder hooks.scad>
+use <hooks.scad>
 use <hanging holders.scad>
 use <tripod stand.scad>
 use <wall sconces.scad>

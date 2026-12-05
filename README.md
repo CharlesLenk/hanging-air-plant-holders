@@ -17,9 +17,13 @@ PLA works well for the holders. Supports are needed because the model will not s
 
 ## Assembly
 
+
+
 ## Dimensions
 
 With the default settings, each holder is 80mm (about 3-1/8") tall, not including the eyelets. The rods that make up each holder are 3.5mm thick.
+
+The hooks are 12mm x 21mm (about 0.5" by 0.8") and have a 3mm wire diameter.
 
 ## Models in this Project
 
