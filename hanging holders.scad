@@ -110,7 +110,7 @@ module eyelets(height, angle, with_platform = false) {
 				}
 			}
 		} else {
-			xy_cut(-eyelet_d/2 - edge_d + 0.3, size = 10) {
+			xy_cut(-eyelet_d/2 - 0.8 * edge_d, size = 10) {
 				eyelet();
 			}
 		}

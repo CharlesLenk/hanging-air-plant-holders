@@ -6,7 +6,7 @@ files=Folder(
     contents=[
         Folder(
             name='holders',
-            contents=[Model(name='holder_{}'.format(name), file_name='holder_{}_{}'.format(name, height), height=height) for height in range(65, 96, 15)
+            contents=[Model(name='holder_{}'.format(name), file_name='holder_{}'.format(name), height=height) for height in range(65, 96, 15)
                         for name in ['cube', 'double_cube', 'diamond', 'teardrop']]
         ),
         Folder(

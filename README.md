@@ -2,10 +2,10 @@
 
 These chainable, geometric holders let you hang air plants in a window or anywhere else you'd like some green. Each holder is available in three sizes by default, but the model is parametric and open source so you can customize it to any size you need. 
 
-![](images/chained.webp)
 |||
 |-|-|
 |![](images/pyramid-thumb.webp)|![](images/diamond-thumb.webp)|
+|![](images/chained.webp)|![](images/pyramid.webp)|
 
 ## Printing
 
@@ -17,11 +17,15 @@ PLA works well for the holders. Supports are needed because the model will not s
 
 ## Assembly
 
+Because the hooks are designed to not fall off, they can be a little hard to put on. Assembly works best if you line the gap in the hook up with the eyelet, then push the hook on while twisting slightly.
 
+![](images/hook_assembly.jpg)
 
 ## Dimensions
 
-With the default settings, each holder is 80mm (about 3-1/8") tall, not including the eyelets. The rods that make up each holder are 3.5mm thick.
+With the default settings, each holder will export in 65mm, 80mm, and 95mm heights (not including the eyelets). The rods that make up each holder are 3.5mm thick.
+
+The hooks are about 1cm x 2cm.
 
 The hooks are 12mm x 21mm (about 0.5" by 0.8") and have a 3mm wire diameter.
 
@@ -40,7 +44,8 @@ Everything below this point is only relevant if you want to download this projec
 
 ## Cloning this Repository
 
-This project uses a submodule for common SCAD code. If the submodule is not initialized, the `openscad-utilities` directory will be empty, and the project won't render.
+This project uses a submodule for common SCAD code. If the submodule is not initialized, the `openscad-utilities`
+directory will be empty, and the project won't render.
 
 To get the submodule code when cloning, add the `--recurse-submodules` option to the clone command. For example:
 > `git clone [Project URL] --recurse-submodules`
@@ -52,15 +57,19 @@ If you've already cloned the project, run this command in the project root to pu
 
 There are two options for exporting the models:
 
-1. Manually through the [OpenSCAD](https://openscad.org/) UI.
-2. Through the provided export script.
+1. Through the provided [SCAD Export](https://github.com/CharlesLenk/scad_export) script.
+2. Manually through the [OpenSCAD](https://openscad.org/) UI.
 
-As of 2024, the OpenSCAD development preview uses a new rendering engine called Manifold. Using the development preview with Manifold will render the models many times faster, regardless of how you export this project.
+As of 2024, the OpenSCAD development preview uses a new rendering engine called Manifold. Using the development preview
+with Manifold will render the models many times faster, regardless of how you export this project.
 
-### 1. Exporting Manually
+### 1. Exporting with the Script
 
-The `export map.scad` file contains an `if/else` condition where the call to generate each part can be seen. You can either write OpenSCAD code using these calls to build up a print plate, or the part "name" can be manually edited to select each part, which can then be rendered and exported through the OpenSCAD UI like any other project.
+The `export.py` script depends on SCAD Export. To set up SCAD Export and run the script, follow the
+[SCAD Export quick start guide](https://github.com/CharlesLenk/scad-export/wiki/1.-Usage#quick-start).
 
-### 2. Exporting using the Script
+### 2. Exporting Manually
 
-The export script, `export.py`, depends on the [SCAD Export](https://github.com/CharlesLenk/scad_export) library. To use this script follow the instructions in the SCAD Export documentation.
+The `export map.scad` file contains an `if/else` condition where the call to generate each model can be seen. You can
+either write OpenSCAD code using these calls to build up a print plate, or the model "name" can be manually edited to
+select each model, which can then be rendered and exported through the OpenSCAD UI like any other project.
