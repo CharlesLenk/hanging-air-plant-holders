@@ -4,9 +4,12 @@ default_size = 80;
 edge_d = 3.5;
 
 cube_holder(default_size);
-translate([0, default_size]) cube_holder(default_size, double_cube = true);
-translate([0, 2 * default_size]) diamond_holder(default_size);
-translate([0, 3 * default_size]) teardrop_holder(default_size);
+translate([0, default_size])
+	cube_holder(default_size, double_cube = true);
+translate([0, 2 * default_size])
+	diamond_holder(default_size);
+translate([0, 3 * default_size])
+	teardrop_holder(default_size);
 
 module cube_holder(height, double_cube = false) {
 	eyelets(height, 30);
@@ -110,7 +113,7 @@ module eyelets(height, angle, with_platform = false) {
 				}
 			}
 		} else {
-			xy_cut(-eyelet_d/2 - edge_d + 0.3, size = 10) {
+			xy_cut(-eyelet_d/2 - 0.8 * edge_d, size = 10) {
 				eyelet();
 			}
 		}
