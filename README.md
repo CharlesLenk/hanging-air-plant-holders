@@ -4,12 +4,13 @@ These chainable, geometric holders let you hang air plants in a window or anywhe
 
 |||
 |-|-|
-|![](images/pyramid-thumb.webp)|![](images/diamond-thumb.webp)|
-|![](images/chained.webp)|![](images/pyramid.webp)|
+|![](images/chained.webp)|![](images/cube_with_plant.webp)|
+|![](images/double_cube_with_plant.webp)|![](images/diamond_with_plant.webp)|
+|![](images/pyramid_with_plant.webp)|![](images/hooks.webp)|
 
 ## Printing
 
-PETG or similar filament is required for printing the hooks. PLA is not recommended because it is brittle and loosens more over time when under tension, making it likely to fail.
+PETG or similar filament is required for printing the hooks. PLA will likely break during assembly, and is much more likely to fail over time because it creeps under tension.
 
 PLA works well for the holders. Supports are needed because the model will not self-support during printing. Snug supports or tree supports, limited to just the bottom wires of the print, will produce the best results. The below is an image of the cube holder using paint-on snug supports.
 
@@ -17,15 +18,21 @@ PLA works well for the holders. Supports are needed because the model will not s
 
 ## Assembly
 
+A few types of hooks are available:
+
+1. The standard s-hook which securely attached two holders together.
+2. A s-hook with an more opened end to allow holders to be easily be decoupled from each other.
+3. An s-hook with a fully closed loop, and a more open end. I use these ones on string to hang the chains of holders, though either of the other types also works for this.
+
 Because the hooks are designed to not fall off, they can be a little hard to put on. Assembly works best if you line the gap in the hook up with the eyelet, then push the hook on while twisting slightly.
 
-![](images/hook_assembly.jpg)
+![](images/hook_assembly.webp)
+
+Several holders can be chained in a row, though I recommend not hanging anything too heavy from the chain to prevent the holders from breaking.
 
 ## Dimensions
 
 With the default settings, each holder will export in 65mm, 80mm, and 95mm heights (not including the eyelets). The rods that make up each holder are 3.5mm thick.
-
-The hooks are about 1cm x 2cm.
 
 The hooks are 12mm x 21mm (about 0.5" by 0.8") and have a 3mm wire diameter.
 
@@ -33,10 +40,14 @@ The hooks are 12mm x 21mm (about 0.5" by 0.8") and have a 3mm wire diameter.
 
 |Image|Name|File|Description|
 |-|-|-|-|
-|![](images/cube_model-thumb.webp)|`cube_holder`|`hanging holders.scad`|A holder in the shape of a cube.|
-|![](images/double_cube_model-thumb.webp)|`cube_holder`|`hanging holders.scad`|A holder in the shape of a cube, superimposed with another cube rotated at 120 degrees. Has an open side so plants can be inserted.|
-|![](images/pyramid_model-thumb.webp)|`pyramid_holder`|`hanging holders.scad`|A holder with an extended pyramid shape on top.|
-|![](images/diamond_model-thumb.webp)|`diamond_holder`|`hanging holders.scad`|A holder with multiple facets.|
+|![](images/cube_model.webp)|`cube_holder`|`hanging holders.scad`|A holder in the shape of a cube.|
+|![](images/double_cube_model.webp)|`cube_holder`|`hanging holders.scad`|A holder in the shape of a cube, superimposed with another cube rotated at 120 degrees. Has an open side so plants can be inserted.|
+|![](images/pyramid_model.webp)|`pyramid_holder`|`hanging holders.scad`|A holder with an extended pyramid shape on top.|
+|![](images/diamond_model.webp)|`diamond_holder`|`hanging holders.scad`|A holder with multiple facets.|
+|![](images/s_hook_model.webp)|`s_hook`|`hooks.scad`|A hook design to securely hold two air plant holders together.|
+|![](images/s_hook_open_side_model.webp)|`s_hook_open_side`|`hooks.scad`|A hook design to allow two air plant holders to be easily decoupled.|
+|![](images/s_hook_closed_side_model.webp)|`s_hook_closed_side`|`hooks.scad`|A hook with a fully closed side that can be tied to string, and an open side that lets holders be easily removed.|
+
 
 # Project Setup for Local Editing
 

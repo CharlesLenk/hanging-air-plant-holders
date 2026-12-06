@@ -4,9 +4,12 @@ default_size = 80;
 edge_d = 3.5;
 
 cube_holder(default_size);
-translate([0, default_size]) cube_holder(default_size, double_cube = true);
-translate([0, 2 * default_size]) diamond_holder(default_size);
-translate([0, 3 * default_size]) teardrop_holder(default_size);
+translate([0, default_size])
+	cube_holder(default_size, double_cube = true);
+translate([0, 2 * default_size])
+	diamond_holder(default_size);
+translate([0, 3 * default_size])
+	teardrop_holder(default_size);
 
 module cube_holder(height, double_cube = false) {
 	eyelets(height, 30);
