@@ -6,7 +6,7 @@ These chainable, geometric holders let you hang air plants in a window or anywhe
 |-|-|
 |![](images/chained.webp)|![](images/cube_with_plant.webp)|
 |![](images/double_cube_with_plant.webp)|![](images/diamond_with_plant.webp)|
-|![](images/pyramid_with_plant.webp)|![](images/hooks.webp)|
+|![](images/teardrop_with_plant.webp)|![](images/hooks.webp)|
 
 ## Printing
 
@@ -41,8 +41,8 @@ The hooks are 12mm x 21mm (about 0.5" by 0.8") and have a 3mm wire diameter.
 |Image|Name|File|Description|
 |-|-|-|-|
 |![](images/cube_model.webp)|`cube_holder`|`hanging holders.scad`|A holder in the shape of a cube.|
-|![](images/double_cube_model.webp)|`cube_holder`|`hanging holders.scad`|A holder in the shape of a cube, superimposed with another cube rotated at 120 degrees. Has an open side so plants can be inserted.|
-|![](images/pyramid_model.webp)|`pyramid_holder`|`hanging holders.scad`|A holder with an extended pyramid shape on top.|
+|![](images/double_cube_model.webp)|`cube_holder(double_cube=true)`|`hanging holders.scad`|A holder in the shape of a cube, superimposed with another cube rotated at 120 degrees. Has an open side so plants can be inserted.|
+|![](images/teardrop_model.webp)|`teardrop_holder`|`hanging holders.scad`|A teardrop-shaped holder with an extended point on top.|
 |![](images/diamond_model.webp)|`diamond_holder`|`hanging holders.scad`|A holder with multiple facets.|
 |![](images/s_hook_model.webp)|`s_hook`|`hooks.scad`|A hook design to securely hold two air plant holders together.|
 |![](images/s_hook_open_side_model.webp)|`s_hook_open_side`|`hooks.scad`|A hook design to allow two air plant holders to be easily decoupled.|
